@@ -10,7 +10,7 @@ Das System verfügt bereits über vordefinierte Controller die nach Bedarf einge
 + [StaticPageController](StaticPageController)
 
 ## View-Widgets
-Es können auch Widgets entwickelt werden, welche in einem Template verwendet werden können. Das Besondere an einem Widget ist, dass es nicht nur ein weiteres Template inkludiert, sondern gleichzeitig eine Funktionalität dahinter stecken kann, wie z.B.: das Abfragen von News:
+Es können auch Widgets entwickelt werden, welche in einem Template verwendet werden können. Das Besondere an einem Widget ist, dass es nicht nur ein weiteres Template inkludiert, sondern gleichzeitig eine Funktionalität dahinter stecken kann.
 + [Beispiel](BeispielView)
 
 
