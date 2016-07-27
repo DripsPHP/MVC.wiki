@@ -6,6 +6,7 @@ Das Model-View-Controller-System (kurz MVC-System) ermöglicht eine Trennung zwi
 
 ## Vorgefertigte Controller
 Das System verfügt bereits über vordefinierte Controller die nach Bedarf eingesetzt werden können
++ [RouteController](RouteController)
 + [CompileController](Compile-Controller)
 + [StaticPageController](StaticPageController)
 
