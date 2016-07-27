@@ -40,9 +40,7 @@ class MyController extends RouteController
     }
 }
 ```
-> Durch den Aufruf von `/user/get` wird eine Seite mit dem Text 'TEST' angezeigt obwohl mit der Route `/user/[auto]`.
-
-
+> Durch den Aufruf von `/user/get` wird eine Seite mit dem Text 'TEST' angezeigt obwohl die Route `/user/[auto]` definiert wurde.
 
 Weitere Informationen zum Routing:
 https://github.com/Prowect/Routing#automatisches-routing
