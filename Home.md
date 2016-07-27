@@ -9,8 +9,8 @@ Das System verfügt bereits über vordefinierte Controller die nach Bedarf einge
 + [CompileController](Compile-Controller)
 + [StaticPageController](StaticPageController)
 
-## View-Widgets
+## Widgets
 Es können auch Widgets entwickelt werden, welche in einem Template verwendet werden können. Das Besondere an einem Widget ist, dass es nicht nur ein weiteres Template inkludiert, sondern gleichzeitig eine Funktionalität dahinter stecken kann.
-+ [Beispiel](BeispielView)
++ [Beispiel](Widget---Beispiel)
 
 
